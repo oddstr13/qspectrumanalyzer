@@ -134,6 +134,6 @@ class QSpectrumAnalyzerSettingsHelp(QtWidgets.QDialog, Ui_QSpectrumAnalyzerSetti
         self.setupUi(self)
 
         monospace_font = QtGui.QFont('monospace')
-        monospace_font.setStyleHint(QtGui.QFont.Monospace)
+        monospace_font.setStyleHint(QtGui.QFont.StyleHint.Monospace)
         self.helpTextEdit.setFont(monospace_font)
         self.helpTextEdit.setPlainText(text)
